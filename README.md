@@ -5,13 +5,15 @@
 We answer Cui, Wan and Dong’s Problem 1 (arXiv:2602.06747v1, §1, p. 2) in the negative by adding two leaves to a theta graph. The resulting eight-vertex linear hypergraph has Berge girth four and equal DP and ordinary coloring counts for every integer k ≥ 2. An exact formula for the difference of these counts explains why the placement of the leaves matters.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25590493](https://doi.org/10.5281/zenodo.25590493)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25590492](https://doi.org/10.5281/zenodo.25590492)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [cui-wan-dong-2026-problem-1](https://mathesis-omega-research.apps.chrono-ai.fun/papers/cui-wan-dong-2026-problem-1?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). A two-leaf counterexample to Cui, Wan and Dong's even-girth DP-coloring problem. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/cui-wan-dong-2026-problem-1?version=2
+Haobo Ma, Wenlin Zhang (2026). A two-leaf counterexample to Cui, Wan and Dong's even-girth DP-coloring problem. Mathesis, version 2. https://doi.org/10.5281/zenodo.25590493
 
 ## Statement progress
 
