@@ -1,0 +1,14 @@
+{
+  "doi": null,
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.25590492-a-two-leaf-counterexample-to-cui-wan-and-dong-s-even-girth-dp-coloring/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.25590492-a-two-leaf-counterexample-to-cui-wan-and-dong-s-even-girth-dp-coloring/zh/"
+  },
+  "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25590492-a-two-leaf-counterexample-to-cui-wan-and-dong-s-even-girth-dp-coloring",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/10.5281-zenodo.25590492-a-two-leaf-counterexample-to-cui-wan-and-dong-s-even-girth-dp-coloring/",
+  "slides": [],
+  "version": 2,
+  "visualizations": [],
+  "work": "cui-wan-dong-2026-problem-1"
+}
